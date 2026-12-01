@@ -90,7 +90,7 @@ STATUS    : ONLINE
       <p>Aplicação completa para cadastrar, listar, editar e excluir livros: API REST em Node.js e Express, banco MySQL e interface em HTML, CSS e JavaScript. Tem validação dos dados no servidor, tratamento de erros (como ISBN duplicado) e configuração por variáveis de ambiente.</p>
       <p><code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>JavaScript</code></p>
       <p><b>Status:</b> funcional, com README e pronto para deploy</p>
-      <a href="https://github.com/inglid-sandeski/DW.CRUD_Livros"><img src="https://img.shields.io/badge/ABRIR_REPOSITÓRIO-5eead4?style=for-the-badge&logo=github&logoColor=0a1020" alt="Abrir repositório CRUD de Livros"></a>
+      <a href="https://github.com/inglid-sandeski/crud-livros-node-mysql"><img src="https://img.shields.io/badge/ABRIR_REPOSITÓRIO-5eead4?style=for-the-badge&logo=github&logoColor=0a1020" alt="Abrir repositório CRUD de Livros"></a>
     </td>
   </tr>
 </table>
@@ -101,9 +101,12 @@ STATUS    : ONLINE
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [📊 Dashboard de Vendas](https://github.com/inglid-sandeski/inglid-sandeski.ied-streamlit) | Dashboard interativo com 8 filtros, 6 indicadores, 14 gráficos e 2 mapas, a partir de um CSV de vendas | `Python` `Streamlit` `Plotly` `pandas` |
-| [📦 Gerenciamento de Estoque](https://github.com/inglid-sandeski/Gerenciamento-de-Estoque) | Cadastro, edição, exclusão e impressão do estoque, com dados no Firebase | `JavaScript` `Firebase` `HTML` `CSS` |
-| [🔎 Buscador de Pokémon](https://github.com/inglid-sandeski/Buscador-de-Pok-mon) | Busca por nome ou habilidade na PokéAPI, com tipos, medidas e fraquezas | `JavaScript` `API REST` `HTML` `CSS` |
+| [🖥️ CRUD de Produtos](https://github.com/inglid-sandeski/crud-produtos-express) | API REST com filtros por status, tipo e texto para controlar equipamentos | `Node.js` `Express` `JavaScript` |
+| [📊 Dashboard de Vendas](https://github.com/inglid-sandeski/dashboard-vendas-streamlit) | Dashboard interativo com 8 filtros, 6 indicadores, 14 gráficos e 2 mapas, a partir de um CSV de vendas | `Python` `Streamlit` `Plotly` `pandas` |
+| [📦 Gerenciamento de Estoque](https://github.com/inglid-sandeski/gerenciamento-estoque-firebase) | Cadastro, edição, exclusão e impressão do estoque, com dados no Firebase | `JavaScript` `Firebase` `HTML` `CSS` |
+| [👤 Detecção Facial](https://github.com/inglid-sandeski/deteccao-facial-opencv) | Detecta rostos em imagens e pela webcam | `Python` `OpenCV` |
+| [🔎 Buscador de Pokémon](https://github.com/inglid-sandeski/buscador-pokemon) · [demo](https://inglid-sandeski.github.io/buscador-pokemon/) | Busca por nome ou habilidade na PokéAPI, com tipos, medidas e fraquezas | `JavaScript` `API REST` `HTML` `CSS` |
+| [🛍️ Vitrine Virtual](https://github.com/inglid-sandeski/vitrine-virtual-ecommerce) · [demo](https://inglid-sandeski.github.io/vitrine-virtual-ecommerce/) | Front-end de loja virtual com vitrine, carrinho, login e contato | `HTML` `CSS` |
 
 <br>
 
