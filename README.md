@@ -136,6 +136,7 @@ STATUS    : ONLINE
 
 <div align="center">
 
+[![Portfólio](https://img.shields.io/badge/Portfólio-0a1020?style=for-the-badge&logo=googlechrome&logoColor=5eead4)](https://inglid-sandeski.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a1020?style=for-the-badge&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/inglid-sandeski-1077861ba/)
 [![Instagram](https://img.shields.io/badge/Instagram-0a1020?style=for-the-badge&logo=instagram&logoColor=5eead4)](https://www.instagram.com/pablynne.sandeski/)
 [![GitHub](https://img.shields.io/badge/GitHub-0a1020?style=for-the-badge&logo=github&logoColor=5eead4)](https://github.com/inglid-sandeski)
