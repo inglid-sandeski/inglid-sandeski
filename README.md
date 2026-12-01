@@ -101,6 +101,7 @@ STATUS    : ONLINE
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
+| [🤖 Chat de Relatórios com IA](https://github.com/inglid-sandeski/chat-relatorios-ia) | Converse com uma IA sobre planilhas e gere relatórios com tabelas e gráficos (function calling) | `Node.js` `Express` `Gemini API` |
 | [🖥️ CRUD de Produtos](https://github.com/inglid-sandeski/crud-produtos-express) | API REST com filtros por status, tipo e texto para controlar equipamentos | `Node.js` `Express` `JavaScript` |
 | [📊 Dashboard de Vendas](https://github.com/inglid-sandeski/dashboard-vendas-streamlit) · [demo](https://dashboard-vendas-inglid.streamlit.app/) | Dashboard interativo com 8 filtros, 6 indicadores, 14 gráficos e 2 mapas, a partir de um CSV de vendas | `Python` `Streamlit` `Plotly` `pandas` |
 | [📦 Gerenciamento de Estoque](https://github.com/inglid-sandeski/gerenciamento-estoque-firebase) | Cadastro, edição, exclusão e impressão do estoque, com dados no Firebase | `JavaScript` `Firebase` `HTML` `CSS` |
